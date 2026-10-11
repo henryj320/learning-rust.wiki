@@ -1,0 +1,1 @@
+These are the notes taken whilst learning Rust. They are rough, and not intended to be used as a guide.
