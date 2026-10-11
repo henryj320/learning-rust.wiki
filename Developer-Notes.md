@@ -1,1 +1,46 @@
 These are the notes taken whilst learning Rust. They are rough, and not intended to be used as a guide.
+
+---
+
+## Look into More
+
+- ` ! ` means it is a macro. So ` println! ` is a macro. What does that mean?
+
+---
+
+## Installing Rust
+
+- On Fedora Linux
+
+- ` sudo dnf install gcc `
+- ` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
+     - Startard installation
+- ` source "$HOME/.cargo/env" `
+
+- ` rustc --version `
+     - rustc 1.99.0 (b940084d7 2026-09-28)
+- ` cargo --version `
+     - cargo 1.99.0 (5f94df478 2026-08-27)
+
+---
+
+## Hello World
+
+- Main the first document and function
+- ` rustc hello-world.rs ` to compile it into a file called "hello-world".
+     - So it creates an executable. You don't need Rust to run a Rust program because it's already compiled into an executable.
+- ` ./hello-world `
+
+---
+
+## Using Cargo
+
+- ` mkdir cargo `
+- ` cd cargo `
+- ` cargo new hello-world `
+- Created a *Cargo.toml* file that looks a lot like *pyproject.toml*
+- Creates a *main.rs* that has Hello world in it
+- ` cd hello-world `
+- ` cargo build `
+
+---
