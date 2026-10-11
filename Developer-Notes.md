@@ -42,5 +42,9 @@ These are the notes taken whilst learning Rust. They are rough, and not intended
 - Creates a *main.rs* that has Hello world in it
 - ` cd hello-world `
 - ` cargo build `
+- Run it with ` ./target/debug/hello-world `
+- Or use ` cargo run ` to both build it and run it in one command
+- ` cargo check ` to lint the code
+- Also use ` cargo build --release ` to create a Production executable
 
 ---
