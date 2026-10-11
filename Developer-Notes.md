@@ -1,5 +1,9 @@
 These are the notes taken whilst learning Rust. They are rough, and not intended to be used as a guide.
 
+This looks useful:
+
+- https://doc.rust-lang.org/stable/book/title-page.html
+
 ---
 
 ## Look into More
