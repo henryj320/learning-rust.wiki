@@ -52,3 +52,11 @@ This looks useful:
 - Also use ` cargo build --release ` to create a Production executable
 
 ---
+
+## Continuing Learning
+
+- Just need some more tutorials to experience
+- Going through the rest of https://doc.rust-lang.org/stable/book/ch02-00-guessing-game-tutorial.html
+
+---
+
