@@ -58,5 +58,9 @@ This looks useful:
 - Just need some more tutorials to experience
 - Going through the rest of https://doc.rust-lang.org/stable/book/ch02-00-guessing-game-tutorial.html
 
+- Uses *cargo.lock* the same as other projects I've worked on. Locks the version of dependencies until you specifically upgrade.
+- You can update with ` cargo update `
+- Added the lang.rust to my LazyVim. Should help with the function name and import suggestions.
+
 ---
 
