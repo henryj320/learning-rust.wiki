@@ -61,6 +61,7 @@ This looks useful:
 - Uses *cargo.lock* the same as other projects I've worked on. Locks the version of dependencies until you specifically upgrade.
 - You can update with ` cargo update `
 - Added the lang.rust to my LazyVim. Should help with the function name and import suggestions.
+- ` mut ` is for reassigning. ` let `, however, also allows changing type and using operations (like multiplication). If you ` mut ` and change the type, it will error.
 
 ---
 
